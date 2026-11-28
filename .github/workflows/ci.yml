@@ -25,4 +25,4 @@ jobs:
       - name: install
         run: pip install -e '.[dev]'
       - name: test
-        run: pip install pytest && pytest -q
+        run: pytest -q
