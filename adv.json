@@ -1,0 +1,1 @@
+{"query":"query { securityAdvisory(ghsaId: \"GHSA-5xjx-3w67-w9x9\") { summary vulnerabilities(first:10) { nodes { package { name } vulnerableVersionRange } } } }"}
